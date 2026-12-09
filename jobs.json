@@ -1,7 +1,55 @@
 {
-  "updated_at": "2026-12-08T09:15:21.873492+00:00",
+  "updated_at": "2026-12-09T08:53:10.346657+00:00",
   "count": 44,
   "jobs": [
+    {
+      "agency": "สำนักงาน ก.พ. เปิดสอบเพื่อวัดความรู้ความสามารถทั่วไป  (ภาค ก. ) ประจำปี 2570 (Paper&Pencil)",
+      "position": "สำนักงาน ก.พ. เปิดสอบเพื่อวัดความรู้ความสามารถทั่วไป  (ภาค ก. ) ประจำปี 2570 (Paper&Pencil)",
+      "amount": "",
+      "apply_date": "13  มกราคม - 2 กุมภาพันธ์ 2570",
+      "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=102",
+      "source": "ประกาศผลสอบ.com"
+    },
+    {
+      "agency": "องค์การบริหารส่วนจังหวัดอุดรธานี",
+      "position": "องค์การบริหารส่วนจังหวัดอุดรธานี  เปิดรับสมัครพนักงานจ้าง 51 อัตรา",
+      "amount": "51 อัตรา",
+      "apply_date": "17-25 ธันวาคม 2569",
+      "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=87",
+      "source": "ประกาศผลสอบ.com"
+    },
+    {
+      "agency": "ศูนย์ศึกษายุทธศาสตร์ สถาบันวิชาการป้องกันประเทศ",
+      "position": "ศูนย์ศึกษายุทธศาสตร์ สถาบันวิชาการป้องกันประเทศ เปิดรับสมัครพนักงานราชการ 1 อัตรา",
+      "amount": "1 อัตรา",
+      "apply_date": "69 - 15 มกราคม 2570",
+      "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=310",
+      "source": "ประกาศผลสอบ.com"
+    },
+    {
+      "agency": "กรมโยธาธิการและผังเมือง",
+      "position": "กรมโยธาธิการและผังเมือง  เปิดรับสมัครพนักงานราชการทั่วไป 4 อัตรา",
+      "amount": "4 อัตรา",
+      "apply_date": "21 - 25 ธันวาคม 2569",
+      "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=203",
+      "source": "ประกาศผลสอบ.com"
+    },
+    {
+      "agency": "กรมศุลกากร",
+      "position": "กรมศุลกากร   เปิดรับสมัครลูกจ้างชั่วคราว 61 อัตรา",
+      "amount": "61 อัตรา",
+      "apply_date": "69 - 19 มกราคม 2570",
+      "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=95",
+      "source": "ประกาศผลสอบ.com"
+    },
+    {
+      "agency": "กรมวิชาการเกษตร",
+      "position": "กรมวิชาการเกษตร   เปิดรับสมัครสอบบรรจุเข้ารับราชการ 3 อัตรา",
+      "amount": "3 อัตรา",
+      "apply_date": "4 - 22 มกราคม 2570",
+      "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=53",
+      "source": "ประกาศผลสอบ.com"
+    },
     {
       "agency": "สำนักเทศกิจ กรุงเทพมหานคร",
       "position": "สำนักเทศกิจ กรุงเทพมหานคร    เปิดรับสมัครลูกจ้างชั่วคราว 155 อัตรา",
@@ -16,14 +64,6 @@
       "amount": "10 อัตรา",
       "apply_date": "17 - 23 ธันวาคม 2569",
       "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=608",
-      "source": "ประกาศผลสอบ.com"
-    },
-    {
-      "agency": "สำนักงาน ก.พ. เปิดสอบเพื่อวัดความรู้ความสามารถทั่วไป  ประจำปี 2570",
-      "position": "สำนักงาน ก.พ. เปิดสอบเพื่อวัดความรู้ความสามารถทั่วไป  ประจำปี 2570",
-      "amount": "",
-      "apply_date": "6  มกราคม - 2 กุมภาพันธ์ 2570",
-      "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=102",
       "source": "ประกาศผลสอบ.com"
     },
     {
@@ -280,46 +320,6 @@
       "amount": "2 อัตรา",
       "apply_date": "8 - 24 ธันวาคม 2569",
       "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=361",
-      "source": "ประกาศผลสอบ.com"
-    },
-    {
-      "agency": "กรมการข้าว",
-      "position": "กรมการข้าว เปิดรับสมัครสอบบรรจุเข้ารับราชการ 8 อัตรา",
-      "amount": "8 อัตรา",
-      "apply_date": "30 พฤศจิกายน - 22 ธันวาคม 2569",
-      "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=385",
-      "source": "ประกาศผลสอบ.com"
-    },
-    {
-      "agency": "กรมเจรจาการค้าระหว่างประเทศ",
-      "position": "กรมเจรจาการค้าระหว่างประเทศ   เปิดรับสมัครสอบบรรจุเข้ารับราชการ  3 อัตรา",
-      "amount": "3 อัตรา",
-      "apply_date": "1 - 23 ธันวาคม 2569",
-      "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=177",
-      "source": "ประกาศผลสอบ.com"
-    },
-    {
-      "agency": "กรมควบคุมโรค",
-      "position": "กรมควบคุมโรค  เปิดรับสมัครสอบบรรจุเข้ารับราชการ   2 อัตรา",
-      "amount": "2 อัตรา",
-      "apply_date": "24 พฤศจิกายน  - 17 ธันวาคม 2569",
-      "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=280",
-      "source": "ประกาศผลสอบ.com"
-    },
-    {
-      "agency": "สำนักงานอัยการสูงสุด",
-      "position": "สำนักงานอัยการสูงสุด    เปิดรับสมัครพนักงานราชการทั่วไป 21 อัตรา",
-      "amount": "21 อัตรา",
-      "apply_date": "23 พฤศจิกายน - 27 ธันวาคม 2569",
-      "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=589",
-      "source": "ประกาศผลสอบ.com"
-    },
-    {
-      "agency": "สำนักงานอัยการสูงสุด",
-      "position": "สำนักงานอัยการสูงสุด   เปิดรับสมัครสอบบรรจุเข้ารับราชการ 86 อัตรา",
-      "amount": "86 อัตรา",
-      "apply_date": "23 พฤศจิกายน - 27 ธันวาคม 2569",
-      "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=367",
       "source": "ประกาศผลสอบ.com"
     },
     {
