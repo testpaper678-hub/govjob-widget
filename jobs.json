@@ -1,13 +1,37 @@
 {
-  "updated_at": "2026-12-09T08:53:10.346657+00:00",
+  "updated_at": "2026-12-10T12:21:40.202553+00:00",
   "count": 44,
   "jobs": [
     {
-      "agency": "สำนักงาน ก.พ. เปิดสอบเพื่อวัดความรู้ความสามารถทั่วไป  (ภาค ก. ) ประจำปี 2570 (Paper&Pencil)",
-      "position": "สำนักงาน ก.พ. เปิดสอบเพื่อวัดความรู้ความสามารถทั่วไป  (ภาค ก. ) ประจำปี 2570 (Paper&Pencil)",
+      "agency": "สำนักงานเศรษฐกิจการคลัง",
+      "position": "สำนักงานเศรษฐกิจการคลัง  เปิดรับสมัครลูกจ้างชั่วคราวรายเดือน 38 อัตรา",
+      "amount": "38 อัตรา",
+      "apply_date": "วันนี้  -  11 มกราคม 2570",
+      "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=197",
+      "source": "ประกาศผลสอบ.com"
+    },
+    {
+      "agency": "โรงพยาบาลธัญญารักษ์อุดรธานี",
+      "position": "โรงพยาบาลธัญญารักษ์อุดรธานี  เปิดรับสมัครเป็นลูกจ้าง 3 อัตรา",
+      "amount": "3 อัตรา",
+      "apply_date": "วันนี้ -  15 ธันวาคม 2569",
+      "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=567",
+      "source": "ประกาศผลสอบ.com"
+    },
+    {
+      "agency": "สำนักงาน ก.พ. เปิดสอบเพื่อวัดความรู้ความสามารถทั่วไป (ภาค ก.) ประจำปี 2570 (Paper&Pencil)",
+      "position": "สำนักงาน ก.พ. เปิดสอบเพื่อวัดความรู้ความสามารถทั่วไป (ภาค ก.) ประจำปี 2570 (Paper&Pencil)",
       "amount": "",
       "apply_date": "13  มกราคม - 2 กุมภาพันธ์ 2570",
       "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=102",
+      "source": "ประกาศผลสอบ.com"
+    },
+    {
+      "agency": "กรมสรรพสามิต",
+      "position": "กรมสรรพสามิต  เปิดรับสมัครสอบบรรจุเข้ารับราชการ 105 อัตรา",
+      "amount": "105 อัตรา",
+      "apply_date": "69 -  18 มกราคม 2570",
+      "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=635",
       "source": "ประกาศผลสอบ.com"
     },
     {
@@ -296,30 +320,6 @@
       "amount": "7 อัตรา",
       "apply_date": "69 - 4 มกราคม 2570",
       "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=576",
-      "source": "ประกาศผลสอบ.com"
-    },
-    {
-      "agency": "กรมเจ้าท่า",
-      "position": "กรมเจ้าท่า   เปิดรับสมัครพนักงานราชการทั่วไป 32 อัตรา",
-      "amount": "32 อัตรา",
-      "apply_date": "30 พฤศจิกายน - 27 ธันวาคม 2569",
-      "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=507",
-      "source": "ประกาศผลสอบ.com"
-    },
-    {
-      "agency": "กระทรวงการต่างประเทศ",
-      "position": "กระทรวงการต่างประเทศ    เปิดรับสมัครสอบบรรจุเข้ารับราชการ 12 อัตรา",
-      "amount": "12 อัตรา",
-      "apply_date": "69 - 4 มกราคม 2570",
-      "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=276",
-      "source": "ประกาศผลสอบ.com"
-    },
-    {
-      "agency": "สำนักงานศาลปกครอง",
-      "position": "สำนักงานศาลปกครอง   เปิดรับสมัครพนักงานราชการสำนักงานศาลปกครองทั่วไป 2 อัตรา",
-      "amount": "2 อัตรา",
-      "apply_date": "8 - 24 ธันวาคม 2569",
-      "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=361",
       "source": "ประกาศผลสอบ.com"
     },
     {
