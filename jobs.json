@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-11T13:02:05.252891+00:00",
-  "count": 44,
+  "updated_at": "2026-12-12T13:11:10.153798+00:00",
+  "count": 45,
   "jobs": [
     {
       "agency": "กองโรคติดต่อทั่วไป",
@@ -104,14 +104,6 @@
       "amount": "40 อัตรา",
       "apply_date": "11 - 18 ธันวาคม 2569",
       "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=552",
-      "source": "ประกาศผลสอบ.com"
-    },
-    {
-      "agency": "กรมการจัดหางาน",
-      "position": "กรมการจัดหางาน   เปิดรับสมัครลูกจ้างชั่วคราว 27 อัตรา",
-      "amount": "27 อัตรา",
-      "apply_date": "7 - 11 ธันวาคม 2569",
-      "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=211",
       "source": "ประกาศผลสอบ.com"
     },
     {
@@ -323,6 +315,14 @@
       "source": "ประกาศผลสอบ.com"
     },
     {
+      "agency": "กรมเจ้าท่า",
+      "position": "กรมเจ้าท่า   เปิดรับสมัครพนักงานราชการทั่วไป 32 อัตรา",
+      "amount": "32 อัตรา",
+      "apply_date": "30 พฤศจิกายน - 27 ธันวาคม 2569",
+      "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=507",
+      "source": "ประกาศผลสอบ.com"
+    },
+    {
       "agency": "ประกาศผลสอบสำนักงาน ป.ป.ส.   ประจำปี 2569",
       "position": "ประกาศผลสอบสำนักงาน ป.ป.ส.   ประจำปี 2569",
       "amount": "",
@@ -352,6 +352,14 @@
       "amount": "",
       "apply_date": "",
       "link": "https://www.xn--12c4cbf7aots1ayx.com/prd-detail.php?prd_id=453",
+      "source": "ประกาศผลสอบ.com"
+    },
+    {
+      "agency": "กรมการจัดหางาน",
+      "position": "กรมการจัดหางาน   เปิดรับสมัครลูกจ้างชั่วคราว 27 อัตรา",
+      "amount": "27 อัตรา",
+      "apply_date": "7 - 11 ธันวาคม 2569",
+      "link": "https://www.xn--12c4cbf7aots1ayx.com/prd-detail.php?prd_id=211",
       "source": "ประกาศผลสอบ.com"
     }
   ]
