@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-12T13:11:10.153798+00:00",
+  "updated_at": "2026-12-13T11:02:00.873547+00:00",
   "count": 45,
   "jobs": [
+    {
+      "agency": "กองการพัสดุภาครัฐ",
+      "position": "กองการพัสดุภาครัฐ เปิดรับสมัครลูกจ้างชั่วคราวรายเดือน  7 อัตรา",
+      "amount": "7 อัตรา",
+      "apply_date": "69 -  5 มกราคม 2570",
+      "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=123",
+      "source": "ประกาศผลสอบ.com"
+    },
     {
       "agency": "กองโรคติดต่อทั่วไป",
       "position": "กองโรคติดต่อทั่วไป เปิดรับสมัครพนักงานกระทรวงสาธารณสุขทั่วไป  2 อัตรา",
@@ -312,14 +320,6 @@
       "amount": "7 อัตรา",
       "apply_date": "69 - 4 มกราคม 2570",
       "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=576",
-      "source": "ประกาศผลสอบ.com"
-    },
-    {
-      "agency": "กรมเจ้าท่า",
-      "position": "กรมเจ้าท่า   เปิดรับสมัครพนักงานราชการทั่วไป 32 อัตรา",
-      "amount": "32 อัตรา",
-      "apply_date": "30 พฤศจิกายน - 27 ธันวาคม 2569",
-      "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=507",
       "source": "ประกาศผลสอบ.com"
     },
     {
