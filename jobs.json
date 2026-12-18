@@ -1,7 +1,55 @@
 {
-  "updated_at": "2026-12-17T04:06:27.972249+00:00",
-  "count": 44,
+  "updated_at": "2026-12-18T03:28:40.394953+00:00",
+  "count": 53,
   "jobs": [
+    {
+      "agency": "กรมการแพทย์แผนไทยและการแพทย์ทางเลือก",
+      "position": "กรมการแพทย์แผนไทยและการแพทย์ทางเลือก  เปิดรับสมัครพนักงานกระทรวงสาธารณสุขทั่วไป 4  อัตรา",
+      "amount": "4  อัตรา",
+      "apply_date": "22 - 28 ธันวาคม 2569",
+      "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=469",
+      "source": "ประกาศผลสอบ.com"
+    },
+    {
+      "agency": "สถาบันพัฒนาองค์กรชุมชน",
+      "position": "สถาบันพัฒนาองค์กรชุมชน   เปิดรับสมัครเป็นเจ้าหน้าที่สถาบัน 5  อัตรา",
+      "amount": "5  อัตรา",
+      "apply_date": "บัดนี้ - 25 ธันวาคม 2569",
+      "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=622",
+      "source": "ประกาศผลสอบ.com"
+    },
+    {
+      "agency": "การประปาส่วนภูมิภาคเขต 10",
+      "position": "การประปาส่วนภูมิภาคเขต 10   เปิดรับสมัครลูกจ้างชั่วคราวรายเดือน 5  อัตรา",
+      "amount": "5  อัตรา",
+      "apply_date": "18 - 29 ธันวาคม 2569",
+      "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=163",
+      "source": "ประกาศผลสอบ.com"
+    },
+    {
+      "agency": "สำนักงาน ก.พ.",
+      "position": "สำนักงาน ก.พ.  เปิดรับสมัครลูกจ้างชั่วคราว  3  อัตรา",
+      "amount": "3  อัตรา",
+      "apply_date": "69 -  8 มกราคม 2570",
+      "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=302",
+      "source": "ประกาศผลสอบ.com"
+    },
+    {
+      "agency": "สถาบันสุขภาพจิตเด็กและวัยรุ่นราชนครินทร์",
+      "position": "สถาบันสุขภาพจิตเด็กและวัยรุ่นราชนครินทร์  เปิดรับสมัครพนักงานกระทรวงสาธารณสุขทั่วไป  2  อัตรา",
+      "amount": "2  อัตรา",
+      "apply_date": "วันนี้ - 14 มกราคม 2570",
+      "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=259",
+      "source": "ประกาศผลสอบ.com"
+    },
+    {
+      "agency": "กรมวิชาการเกษตร",
+      "position": "กรมวิชาการเกษตร  เปิดรับสมัครพนักงานราชการทั่วไป 1  อัตรา",
+      "amount": "1  อัตรา",
+      "apply_date": "4 - 8 มกราคม 2570",
+      "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=543",
+      "source": "ประกาศผลสอบ.com"
+    },
     {
       "agency": "สำนักงานปลัดกระทรวงสาธารณสุข",
       "position": "สำนักงานปลัดกระทรวงสาธารณสุข  เปิดรับสมัครพนักงานราชการทั่วไป 4  อัตรา",
@@ -275,67 +323,11 @@
       "source": "ประกาศผลสอบ.com"
     },
     {
-      "agency": "กรมพัฒนาธุรกิจการค้า",
-      "position": "กรมพัฒนาธุรกิจการค้า  เปิดรับสมัครสอบบรรจุเข้ารับราชการ 5 อัตรา",
-      "amount": "5 อัตรา",
-      "apply_date": "8 - 30 ธันวาคม 2569",
-      "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=248",
-      "source": "ประกาศผลสอบ.com"
-    },
-    {
-      "agency": "กรมทรัพย์สินทางปัญญา",
-      "position": "กรมทรัพย์สินทางปัญญา  เปิดรับสมัครพนักงานราชการทั่วไป 6 อัตรา",
-      "amount": "6 อัตรา",
-      "apply_date": "วันนี้ - 24 ธันวาคม 2569",
-      "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=419",
-      "source": "ประกาศผลสอบ.com"
-    },
-    {
-      "agency": "กรมศิลปากร",
-      "position": "กรมศิลปากร   เปิดรับสมัครสอบบรรจุเข้ารับราชการ 13 อัตรา",
-      "amount": "13 อัตรา",
-      "apply_date": "1 - 29 ธันวาคม 2569",
-      "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=57",
-      "source": "ประกาศผลสอบ.com"
-    },
-    {
-      "agency": "กระทรวงการต่างประเทศ",
-      "position": "กระทรวงการต่างประเทศ    เปิดรับสมัครพนักงานราชการทั่วไป 7 อัตรา",
-      "amount": "7 อัตรา",
-      "apply_date": "69 - 4 มกราคม 2570",
-      "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=576",
-      "source": "ประกาศผลสอบ.com"
-    },
-    {
-      "agency": "กรมเจ้าท่า",
-      "position": "กรมเจ้าท่า   เปิดรับสมัครพนักงานราชการทั่วไป 32 อัตรา",
-      "amount": "32 อัตรา",
-      "apply_date": "30 พฤศจิกายน - 27 ธันวาคม 2569",
-      "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=507",
-      "source": "ประกาศผลสอบ.com"
-    },
-    {
-      "agency": "กระทรวงการต่างประเทศ",
-      "position": "กระทรวงการต่างประเทศ    เปิดรับสมัครสอบบรรจุเข้ารับราชการ 12 อัตรา",
-      "amount": "12 อัตรา",
-      "apply_date": "69 - 4 มกราคม 2570",
-      "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=276",
-      "source": "ประกาศผลสอบ.com"
-    },
-    {
       "agency": "ประกาศผลสอบ ตำรวจ สายงานอำนวยการและสนับสนุน 900 อัตรา  ประจำปี 2569 (ตรวจสอบผลคะแนนได้แล้ว)",
       "position": "ประกาศผลสอบ ตำรวจ สายงานอำนวยการและสนับสนุน 900 อัตรา  ประจำปี 2569 (ตรวจสอบผลคะแนนได้แล้ว)",
       "amount": "900 อัตรา",
       "apply_date": "",
       "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=554",
-      "source": "ประกาศผลสอบ.com"
-    },
-    {
-      "agency": "โรงพยาบาลธัญญารักษ์อุดรธานี",
-      "position": "โรงพยาบาลธัญญารักษ์อุดรธานี  เปิดรับสมัครเป็นลูกจ้าง 3 อัตรา",
-      "amount": "3 อัตรา",
-      "apply_date": "วันนี้ - 15 ธันวาคม 2569",
-      "link": "https://www.xn--12c4cbf7aots1ayx.com/prd-detail.php?prd_id=567",
       "source": "ประกาศผลสอบ.com"
     },
     {
@@ -352,6 +344,86 @@
       "amount": "",
       "apply_date": "",
       "link": "https://www.xn--12c4cbf7aots1ayx.com/prd-detail.php?prd_id=453",
+      "source": "ประกาศผลสอบ.com"
+    },
+    {
+      "agency": "โรงพยาบาลธัญญารักษ์อุดรธานี",
+      "position": "โรงพยาบาลธัญญารักษ์อุดรธานี  เปิดรับสมัครเป็นลูกจ้าง 3 อัตรา",
+      "amount": "3 อัตรา",
+      "apply_date": "วันนี้ - 15 ธันวาคม 2569",
+      "link": "https://www.xn--12c4cbf7aots1ayx.com/prd-detail.php?prd_id=567",
+      "source": "ประกาศผลสอบ.com"
+    },
+    {
+      "agency": "กรมการจัดหางาน",
+      "position": "กรมการจัดหางาน   เปิดรับสมัครลูกจ้างชั่วคราว 27 อัตรา",
+      "amount": "27 อัตรา",
+      "apply_date": "7 - 11 ธันวาคม 2569",
+      "link": "https://www.xn--12c4cbf7aots1ayx.com/prd-detail.php?prd_id=211",
+      "source": "ประกาศผลสอบ.com"
+    },
+    {
+      "agency": "การฌาปนกิจสงเคราะห์ของกระทรวงสาธารณสุข",
+      "position": "การฌาปนกิจสงเคราะห์ของกระทรวงสาธารณสุข   เปิดรับสมัครจ้างเป็นพนักงาน ฌกส.  12 อัตรา",
+      "amount": "12 อัตรา",
+      "apply_date": "วันนี้ - 15 ธันวาคม 2569",
+      "link": "https://www.xn--12c4cbf7aots1ayx.com/prd-detail.php?prd_id=137",
+      "source": "ประกาศผลสอบ.com"
+    },
+    {
+      "agency": "สำนักงานเงินทุนส่งเสริมกิจการเทศบาล",
+      "position": "สำนักงานเงินทุนส่งเสริมกิจการเทศบาล  เปิดรับสมัครพนักงานจ้าง 3 อัตรา",
+      "amount": "3 อัตรา",
+      "apply_date": "วันนี้ - 14 ธันวาคม 2569",
+      "link": "https://www.xn--12c4cbf7aots1ayx.com/prd-detail.php?prd_id=319",
+      "source": "ประกาศผลสอบ.com"
+    },
+    {
+      "agency": "กรมการขนส่งทางบก",
+      "position": "กรมการขนส่งทางบก  เปิดรับสมัครลูกจ้างเหมาบริการรายบุคคล 6 อัตรา",
+      "amount": "6 อัตรา",
+      "apply_date": "วันนี้ - 15 ธันวาคม 2569",
+      "link": "https://www.xn--12c4cbf7aots1ayx.com/prd-detail.php?prd_id=19",
+      "source": "ประกาศผลสอบ.com"
+    },
+    {
+      "agency": "สถาบันวิจัยระบบสาธารณสุข (สวรส.)",
+      "position": "สถาบันวิจัยระบบสาธารณสุข (สวรส.)   เปิดรับสมัครพนักงานและจ้างเหมาบริการ 2 อัตรา",
+      "amount": "2 อัตรา",
+      "apply_date": "วันนี้ - 15 ธันวาคม 2569",
+      "link": "https://www.xn--12c4cbf7aots1ayx.com/prd-detail.php?prd_id=129",
+      "source": "ประกาศผลสอบ.com"
+    },
+    {
+      "agency": "ท่าอากาศยานกระบี่",
+      "position": "ท่าอากาศยานกระบี่ เปิดรับสมัครลูกจ้างทุนหมุนเวียน 9 อัตรา",
+      "amount": "9 อัตรา",
+      "apply_date": "1 - 10 ธันวาคม 2569",
+      "link": "https://www.xn--12c4cbf7aots1ayx.com/prd-detail.php?prd_id=627",
+      "source": "ประกาศผลสอบ.com"
+    },
+    {
+      "agency": "กรมส่งเสริมและพัฒนาคุณภาพชีวิตคนพิการ",
+      "position": "กรมส่งเสริมและพัฒนาคุณภาพชีวิตคนพิการ   เปิดรับสมัครลูกจ้างเหมาบริการ 1 อัตรา",
+      "amount": "1 อัตรา",
+      "apply_date": "วันนี้ - 30 พฤศจิกายน 2569",
+      "link": "https://www.xn--12c4cbf7aots1ayx.com/prd-detail.php?prd_id=140",
+      "source": "ประกาศผลสอบ.com"
+    },
+    {
+      "agency": "สำนักงานคณะกรรมการนโยบายที่ดินแห่งชาติ (สคทช.)",
+      "position": "สำนักงานคณะกรรมการนโยบายที่ดินแห่งชาติ (สคทช.)  เปิดรับสมัครจ้างเหมาบริการ 2 อัตรา",
+      "amount": "2 อัตรา",
+      "apply_date": "วันนี้ - 7 ธันวาคม 2569",
+      "link": "https://www.xn--12c4cbf7aots1ayx.com/prd-detail.php?prd_id=501",
+      "source": "ประกาศผลสอบ.com"
+    },
+    {
+      "agency": "กรมทรัพยากรน้ำบาดาล",
+      "position": "กรมทรัพยากรน้ำบาดาล  เปิดรับสมัครลูกจ้างชั่วคราวรายเดือน 3 อัตรา",
+      "amount": "3 อัตรา",
+      "apply_date": "1 - 15 ธันวาคม 2569",
+      "link": "https://www.xn--12c4cbf7aots1ayx.com/prd-detail.php?prd_id=51",
       "source": "ประกาศผลสอบ.com"
     }
   ]
