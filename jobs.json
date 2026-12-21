@@ -1,7 +1,23 @@
 {
-  "updated_at": "2026-12-20T03:03:13.198681+00:00",
-  "count": 55,
+  "updated_at": "2026-12-21T03:25:59.617969+00:00",
+  "count": 43,
   "jobs": [
+    {
+      "agency": "สํานักงานนโยบายและแผนพลังงาน กระทรวงพลังงาน",
+      "position": "สํานักงานนโยบายและแผนพลังงาน กระทรวงพลังงาน  เปิดรับสมัครจ้างเหมาบริการบุคคลธรรมดา 1  อัตรา",
+      "amount": "1  อัตรา",
+      "apply_date": "",
+      "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=623",
+      "source": "ประกาศผลสอบ.com"
+    },
+    {
+      "agency": "สกร.จังหวัดสระบุรี",
+      "position": "สกร.จังหวัดสระบุรี  เปิดรับสมัครพนักงานราชการทั่วไป 9  อัตรา",
+      "amount": "9  อัตรา",
+      "apply_date": "",
+      "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=409",
+      "source": "ประกาศผลสอบ.com"
+    },
     {
       "agency": "กรมโยธาธิการและผังเมือง",
       "position": "กรมโยธาธิการและผังเมือง  เปิดรับสมัครสอบบรรจุเข้ารับราชการ 20  อัตรา",
@@ -291,14 +307,6 @@
       "source": "ประกาศผลสอบ.com"
     },
     {
-      "agency": "ท่าอากาศยานขอนแก่น",
-      "position": "ท่าอากาศยานขอนแก่น  เปิดรับสมัครลูกจ้างทุนหมุนเวียน 7 อัตรา",
-      "amount": "7 อัตรา",
-      "apply_date": "1 - 20 ธันวาคม 2569",
-      "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=299",
-      "source": "ประกาศผลสอบ.com"
-    },
-    {
       "agency": "ธนาคารอาคารสงเคราะห์",
       "position": "ธนาคารอาคารสงเคราะห์ เปิดรับสมัครบุคคลภายนอกเพื่อเป็นลูกจ้าง 3 อัตรา",
       "amount": "3 อัตรา",
@@ -312,14 +320,6 @@
       "amount": "5 อัตรา",
       "apply_date": "8 - 30 ธันวาคม 2569",
       "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=248",
-      "source": "ประกาศผลสอบ.com"
-    },
-    {
-      "agency": "กรมทรัพย์สินทางปัญญา",
-      "position": "กรมทรัพย์สินทางปัญญา  เปิดรับสมัครพนักงานราชการทั่วไป 6 อัตรา",
-      "amount": "6 อัตรา",
-      "apply_date": "วันนี้ - 24 ธันวาคม 2569",
-      "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=419",
       "source": "ประกาศผลสอบ.com"
     },
     {
@@ -344,102 +344,6 @@
       "amount": "",
       "apply_date": "",
       "link": "https://www.xn--12c4cbf7aots1ayx.com/prd-detail.php?prd_id=453",
-      "source": "ประกาศผลสอบ.com"
-    },
-    {
-      "agency": "โรงพยาบาลธัญญารักษ์อุดรธานี",
-      "position": "โรงพยาบาลธัญญารักษ์อุดรธานี  เปิดรับสมัครเป็นลูกจ้าง 3 อัตรา",
-      "amount": "3 อัตรา",
-      "apply_date": "วันนี้ - 15 ธันวาคม 2569",
-      "link": "https://www.xn--12c4cbf7aots1ayx.com/prd-detail.php?prd_id=567",
-      "source": "ประกาศผลสอบ.com"
-    },
-    {
-      "agency": "สถาบันสุขภาพเด็กแห่งชาติมหาราชินี",
-      "position": "สถาบันสุขภาพเด็กแห่งชาติมหาราชินี   เปิดรับสมัครพนักงานกระทรวงสาธารณสุขทั่วไป 40 อัตรา",
-      "amount": "40 อัตรา",
-      "apply_date": "11 - 18 ธันวาคม 2569",
-      "link": "https://www.xn--12c4cbf7aots1ayx.com/prd-detail.php?prd_id=552",
-      "source": "ประกาศผลสอบ.com"
-    },
-    {
-      "agency": "กรมการจัดหางาน",
-      "position": "กรมการจัดหางาน   เปิดรับสมัครลูกจ้างชั่วคราว 27 อัตรา",
-      "amount": "27 อัตรา",
-      "apply_date": "7 - 11 ธันวาคม 2569",
-      "link": "https://www.xn--12c4cbf7aots1ayx.com/prd-detail.php?prd_id=211",
-      "source": "ประกาศผลสอบ.com"
-    },
-    {
-      "agency": "การฌาปนกิจสงเคราะห์ของกระทรวงสาธารณสุข",
-      "position": "การฌาปนกิจสงเคราะห์ของกระทรวงสาธารณสุข   เปิดรับสมัครจ้างเป็นพนักงาน ฌกส.  12 อัตรา",
-      "amount": "12 อัตรา",
-      "apply_date": "วันนี้ - 15 ธันวาคม 2569",
-      "link": "https://www.xn--12c4cbf7aots1ayx.com/prd-detail.php?prd_id=137",
-      "source": "ประกาศผลสอบ.com"
-    },
-    {
-      "agency": "สำนักงานเงินทุนส่งเสริมกิจการเทศบาล",
-      "position": "สำนักงานเงินทุนส่งเสริมกิจการเทศบาล  เปิดรับสมัครพนักงานจ้าง 3 อัตรา",
-      "amount": "3 อัตรา",
-      "apply_date": "วันนี้ - 14 ธันวาคม 2569",
-      "link": "https://www.xn--12c4cbf7aots1ayx.com/prd-detail.php?prd_id=319",
-      "source": "ประกาศผลสอบ.com"
-    },
-    {
-      "agency": "สำนักงานการวิจัยแห่งชาติ",
-      "position": "สำนักงานการวิจัยแห่งชาติ  เปิดรับสมัครพนักงานราชการทั่วไป 1 อัตรา",
-      "amount": "1 อัตรา",
-      "apply_date": "11 - 18 ธันวาคม 2569",
-      "link": "https://www.xn--12c4cbf7aots1ayx.com/prd-detail.php?prd_id=58",
-      "source": "ประกาศผลสอบ.com"
-    },
-    {
-      "agency": "กรมการขนส่งทางบก",
-      "position": "กรมการขนส่งทางบก  เปิดรับสมัครลูกจ้างเหมาบริการรายบุคคล 6 อัตรา",
-      "amount": "6 อัตรา",
-      "apply_date": "วันนี้ - 15 ธันวาคม 2569",
-      "link": "https://www.xn--12c4cbf7aots1ayx.com/prd-detail.php?prd_id=19",
-      "source": "ประกาศผลสอบ.com"
-    },
-    {
-      "agency": "สํานักงาน กขค.",
-      "position": "สํานักงาน กขค.  เปิดรับสมัครจ้างเหมาบริการบุคคล  1 อัตรา",
-      "amount": "1 อัตรา",
-      "apply_date": "วันนี้ - 18 ธันวาคม 2569",
-      "link": "https://www.xn--12c4cbf7aots1ayx.com/prd-detail.php?prd_id=136",
-      "source": "ประกาศผลสอบ.com"
-    },
-    {
-      "agency": "สถาบันวิจัยระบบสาธารณสุข (สวรส.)",
-      "position": "สถาบันวิจัยระบบสาธารณสุข (สวรส.)   เปิดรับสมัครพนักงานและจ้างเหมาบริการ 2 อัตรา",
-      "amount": "2 อัตรา",
-      "apply_date": "วันนี้ - 15 ธันวาคม 2569",
-      "link": "https://www.xn--12c4cbf7aots1ayx.com/prd-detail.php?prd_id=129",
-      "source": "ประกาศผลสอบ.com"
-    },
-    {
-      "agency": "กรมการกงสุล",
-      "position": "กรมการกงสุล  เปิดรับสมัครพนักงานจ้างเหมาบริการ 14 อัตรา",
-      "amount": "14 อัตรา",
-      "apply_date": "วันนี้ - 18 ธันวาคม 2569",
-      "link": "https://www.xn--12c4cbf7aots1ayx.com/prd-detail.php?prd_id=598",
-      "source": "ประกาศผลสอบ.com"
-    },
-    {
-      "agency": "สกร. สมุทรปราการ",
-      "position": "สกร. สมุทรปราการ   เปิดรับสมัครพนักงานจ้างเหมาบริการ 2 อัตรา",
-      "amount": "2 อัตรา",
-      "apply_date": "วันนี้ - 18 ธันวาคม 2569",
-      "link": "https://www.xn--12c4cbf7aots1ayx.com/prd-detail.php?prd_id=486",
-      "source": "ประกาศผลสอบ.com"
-    },
-    {
-      "agency": "กรมส่งเสริมและพัฒนาคุณภาพชีวิตคนพิการ",
-      "position": "กรมส่งเสริมและพัฒนาคุณภาพชีวิตคนพิการ   เปิดรับสมัครลูกจ้างเหมาบริการ 1 อัตรา",
-      "amount": "1 อัตรา",
-      "apply_date": "วันนี้ - 30 พฤศจิกายน 2569",
-      "link": "https://www.xn--12c4cbf7aots1ayx.com/prd-detail.php?prd_id=140",
       "source": "ประกาศผลสอบ.com"
     }
   ]
