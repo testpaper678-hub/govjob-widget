@@ -1,7 +1,39 @@
 {
-  "updated_at": "2026-12-24T04:23:58.004325+00:00",
-  "count": 42,
+  "updated_at": "2026-12-25T04:03:03.801495+00:00",
+  "count": 43,
   "jobs": [
+    {
+      "agency": "จังหวัดนนทบุรี",
+      "position": "จังหวัดนนทบุรี  เปิดรับสมัครสอบบรรจุเป็นสมาชิกกองอาสารักษาดินแดน 18 อัตรา",
+      "amount": "18 อัตรา",
+      "apply_date": "4 -15 มกราคม 2570",
+      "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=283",
+      "source": "ประกาศผลสอบ.com"
+    },
+    {
+      "agency": "สำนักงานสรรพากรภาค 1",
+      "position": "สำนักงานสรรพากรภาค 1  เปิดรับสมัครลูกจ้างชั่วคราว  6 อัตรา",
+      "amount": "6 อัตรา",
+      "apply_date": "11 - 29 มกราคม 2570",
+      "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=292",
+      "source": "ประกาศผลสอบ.com"
+    },
+    {
+      "agency": "กรมการค้าต่างประเทศ",
+      "position": "กรมการค้าต่างประเทศ  เปิดรับสมัครพนักงานราชการทั่วไป 3 อัตรา",
+      "amount": "3 อัตรา",
+      "apply_date": "4 - 17 มกราคม 2570",
+      "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=55",
+      "source": "ประกาศผลสอบ.com"
+    },
+    {
+      "agency": "สำนักงานสรรพสามิตพื้นที่กรุงเทพมหานคร 4",
+      "position": "สำนักงานสรรพสามิตพื้นที่กรุงเทพมหานคร 4  เปิดรับสมัครลูกจ้างชั่วคราว  1 อัตรา",
+      "amount": "1 อัตรา",
+      "apply_date": "69 - 5 มกราคม 2570",
+      "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=272",
+      "source": "ประกาศผลสอบ.com"
+    },
     {
       "agency": "กรมธนารักษ์",
       "position": "กรมธนารักษ์  เปิดรับสมัครพนักงานราชการ 11 อัตรา",
@@ -296,30 +328,6 @@
       "amount": "",
       "apply_date": "วันนี้ -  28 มกราคม 2570",
       "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=71",
-      "source": "ประกาศผลสอบ.com"
-    },
-    {
-      "agency": "สำนักงานบริหารหนี้สาธารณะ",
-      "position": "สำนักงานบริหารหนี้สาธารณะ  เปิดรับสมัครลูกจ้างชั่วคราวรายเดือน  24 อัตรา",
-      "amount": "24 อัตรา",
-      "apply_date": "8 - 29 ธันวาคม  2569",
-      "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=412",
-      "source": "ประกาศผลสอบ.com"
-    },
-    {
-      "agency": "TED Fund สำนักงานปลัดกระทรวง อว.",
-      "position": "TED Fund สำนักงานปลัดกระทรวง อว.  เปิดรับสมัครพนักงานทุนหมุนเวียน 4 อัตรา",
-      "amount": "4 อัตรา",
-      "apply_date": "วันนี้ - 31 ธันวาคม  2569",
-      "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=175",
-      "source": "ประกาศผลสอบ.com"
-    },
-    {
-      "agency": "สำนักงานศาลปกครอง",
-      "position": "สำนักงานศาลปกครอง  เปิดรับสมัครพนักงานราชการสำนักงานศาลปกครองทั่วไป  3 ตำแหน่ง",
-      "amount": "3 ตำแหน่ง",
-      "apply_date": "21 ธันวาคม - 5 มกราคม 2570",
-      "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=547",
       "source": "ประกาศผลสอบ.com"
     },
     {
