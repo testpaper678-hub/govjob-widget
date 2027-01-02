@@ -1,7 +1,15 @@
 {
-  "updated_at": "2027-01-01T04:51:03.410168+00:00",
+  "updated_at": "2027-01-02T04:20:23.232689+00:00",
   "count": 44,
   "jobs": [
+    {
+      "agency": "กรมการพัฒนาชุมชน",
+      "position": "กรมการพัฒนาชุมชน  เปิดรับสมัครพนักงานจ้างเหมาเอกชนปฏิบัติงาน 11 อัตรา",
+      "amount": "11 อัตรา",
+      "apply_date": "บัดนี้ - 8 มกราคม 2570",
+      "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=6",
+      "source": "ประกาศผลสอบ.com"
+    },
     {
       "agency": "กรมควบคุมมลพิษ",
       "position": "กรมควบคุมมลพิษ  เปิดรับสมัครพนักงาน 1 อัตรา",
@@ -312,14 +320,6 @@
       "amount": "3 อัตรา",
       "apply_date": "4 - 22 มกราคม 2570",
       "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=53",
-      "source": "ประกาศผลสอบ.com"
-    },
-    {
-      "agency": "สำนักเทศกิจ กรุงเทพมหานคร",
-      "position": "สำนักเทศกิจ กรุงเทพมหานคร    เปิดรับสมัครลูกจ้างชั่วคราว 155 อัตรา",
-      "amount": "155 อัตรา",
-      "apply_date": "69 - 5 มกราคม 2570",
-      "link": "https://www.xn--12c4cbf7aots1ayx.comprd-detail.php?prd_id=398",
       "source": "ประกาศผลสอบ.com"
     },
     {
